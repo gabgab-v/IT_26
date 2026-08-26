@@ -191,7 +191,7 @@
                 <h1>Welcome Back</h1>
                 <p class="login-subtitle">Please sign in to continue</p>
             </div>
-            <form method="POST" action="{{ route('login') }}">
+            <form method="POST" action="{{ route('admin.login') }}">
                 @csrf
 
                 <!-- Email Address -->
